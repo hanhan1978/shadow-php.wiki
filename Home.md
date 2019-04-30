@@ -1,3 +1,5 @@
+# 目的
+php-fpmでHello Worldがどのように実行されるのかを、できるだけ詳細に追いかける。
 
 # Refererences
 
