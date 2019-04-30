@@ -1,7 +1,11 @@
 # 目的
 php-fpmでHello Worldがどのように実行されるのかを、できるだけ詳細に追いかける。
+php-fpmの php_sapi_nameは `fpm-fcgi`
+
 
 # Refererences
+## 単語
+- SAPI（エスエイピーアイ） PHPスクリプトはSAPIを通じて実行される。（この表現は曖昧なので訂正が必要）
 
 ## Slides & Blogs
 - [php-src の歩き方](https://www.slideshare.net/do_aki/phpsrc)
@@ -13,3 +17,7 @@ php-fpmでHello Worldがどのように実行されるのかを、できるだ�
 ## GNU GLOBALS
 - [PHP7.2](https://src.hanhans.net/php72/)
 - [PHP5.5](https://src.hanhans.net/php55/)
+
+## memo
+とりあえず、全体的にダラッと書いていく。
+長くなってきたら、ページ分割。
