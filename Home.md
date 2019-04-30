@@ -1,0 +1,12 @@
+
+# Refererences
+
+## Slides & Blogs
+- [php-src の歩き方](https://www.slideshare.net/do_aki/phpsrc)
+- [PHP による hello world 入門](http://tech.respect-pal.jp/php-helloworld/)
+- [PHPでのデバッグ方法](https://techblog.yahoo.co.jp/tips/php/)
+- [PHP AST徹底解説](https://www.slideshare.net/do_aki/php-ast)
+
+## GNU GLOBALS
+- [PHP7.2](https://src.hanhans.net/php72/)
+- [PHP5.5](https://src.hanhans.net/php55/)
