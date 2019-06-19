@@ -69,3 +69,6 @@ phpenvのデフォルトのconfigureオプションは `cat php-build/share/php-
 ```
 
 なので、一般的に必要とされるものはだいたい入ってる。phpdbgもデフォで入る。
+
+# php-fpmのデバッグ実行
+https://gist.github.com/guilhermeblanco/894d3288e17d4cd11f19f58d9c0fd253
