@@ -70,5 +70,16 @@ phpenvのデフォルトのconfigureオプションは `cat php-build/share/php-
 
 なので、一般的に必要とされるものはだいたい入ってる。phpdbgもデフォで入る。
 
+デバッグ情報付きでコンパイルする場合
+```
+PHP_BUILD_CONFIGURE_OPTS="--enable-debug" phpenv install 7.3.5
+```
+これで動くのかは検証中
+
+
+または、上記のphp-buildのdefault-optionを直接書き換える
+`--disable-debug` -> `--enable-debug`
+こっちのが確実
+
 # php-fpmのデバッグ実行
 https://gist.github.com/guilhermeblanco/894d3288e17d4cd11f19f58d9c0fd253
