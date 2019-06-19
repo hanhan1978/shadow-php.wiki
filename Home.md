@@ -15,6 +15,7 @@ php-fpmの php_sapi_nameは `fpm-fcgi`
 - [PHPとSAPIとZend Engine3と](https://www.slideshare.net/do_aki/php-sapi-zendengine3)
 
 ## GNU GLOBALS
+- [PHP7.3](https://src.hanhans.net/php73/)
 - [PHP7.2](https://src.hanhans.net/php72/)
 - [PHP5.5](https://src.hanhans.net/php55/)
 
