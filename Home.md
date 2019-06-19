@@ -27,6 +27,45 @@ php-fpmの php_sapi_nameは `fpm-fcgi`
 https://github.com/phpenv/phpenv のREADMEに従って、php-buildを併用してインストール。
 
 ```
-PHP_BUILD_CONFIGURE_OPTS="--enable-phpdbg" phpenv install 7.3.1
+phpenv install 7.3.1
 ```
-インストール実行時に、追加のconfigureオプションを指定して、phpdbgを有効にしておく。
+phpenvのデフォルトのconfigureオプションは `cat php-build/share/php-build/default_configure_options`
+
+```
+--without-pear
+--with-gd
+--enable-sockets
+--with-jpeg-dir=/usr
+--with-png-dir=/usr
+--enable-exif
+--enable-zip
+--with-zlib
+--with-zlib-dir=/usr
+--with-bz2
+--enable-intl
+--with-kerberos
+--with-openssl
+--enable-soap
+--enable-xmlreader
+--with-xsl
+--enable-ftp
+--enable-cgi
+--with-curl=/usr
+--with-tidy
+--with-xmlrpc
+--enable-sysvsem
+--enable-sysvshm
+--enable-shmop
+--with-mysqli=mysqlnd
+--with-pdo-mysql=mysqlnd
+--with-pdo-sqlite
+--enable-pcntl
+--with-readline
+--enable-mbstring
+--disable-debug
+--enable-fpm
+--enable-bcmath
+--enable-phpdbg
+```
+
+なので、一般的に必要とされるものはだいたい入ってる。phpdbgもデフォで入る。
