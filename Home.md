@@ -26,3 +26,7 @@ php-fpmの php_sapi_nameは `fpm-fcgi`
 ## PHPのソースインストール
 https://github.com/phpenv/phpenv のREADMEに従って、php-buildを併用してインストール。
 
+```
+PHP_BUILD_CONFIGURE_OPTS="--enable-phpdbg" phpenv install 7.3.1
+```
+インストール実行時に、追加のconfigureオプションを指定して、phpdbgを有効にしておく。
