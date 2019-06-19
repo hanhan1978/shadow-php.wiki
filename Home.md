@@ -21,3 +21,7 @@ php-fpmの php_sapi_nameは `fpm-fcgi`
 ## memo
 とりあえず、全体的にダラッと書いていく。
 長くなってきたら、ページ分割。
+
+## PHPのソースインストール
+https://github.com/phpenv/phpenv のREADMEに従って、php-buildを併用してインストール。
+
