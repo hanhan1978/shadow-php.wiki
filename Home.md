@@ -74,12 +74,35 @@ phpenvのデフォルトのconfigureオプションは `cat php-build/share/php-
 ```
 PHP_BUILD_CONFIGURE_OPTS="--enable-debug" phpenv install 7.3.5
 ```
-これで動くのかは検証中
+~~これで動くのかは検証中~~ デフォルトオプションに `--disable-debug` が入っているので上書き出来なかった。
 
 
-または、上記のphp-buildのdefault-optionを直接書き換える
+~~または、~~上記のphp-buildのdefault-optionを直接書き換える
 `--disable-debug` -> `--enable-debug`
-こっちのが確実
+~~こっちのが確実~~ この方法でビルドしないとdebug情報が取得出来ない。
 
 # php-fpmのデバッグ実行
-https://gist.github.com/guilhermeblanco/894d3288e17d4cd11f19f58d9c0fd253
+php-fpmは下記の設定を変更して、masterプロセス1とpoolプロセス1の合計２プロセスになるようにする。
+```
+```
+
+Nginxはdebug中に504Gateway Timeoutが発生しないようにTimeout設定を変更する。下記のconfを `/etc/nginx/conf.d`の中にでも放り込んでおく。
+```timeout.conf
+proxy_connect_timeout       600;
+proxy_send_timeout          600;
+proxy_read_timeout          600;
+send_timeout                600;
+```
+
+`ps aux | grep php-fpm` | grep pool`
+
+出てきたプロセスIDを控えておいて
+
+`sudo gdb -p [process id]`
+
+この状態で
+
+`curl http://localhost/index.php` を実行すると、実行が完了せずにgdb側に捕捉される
+
+あとは、gdb側でひたすらstep実行して読む。
+
