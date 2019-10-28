@@ -24,67 +24,10 @@ php-fpmの php_sapi_nameは `fpm-fcgi`
 長くなってきたら、ページ分割。
 
 ## PHPのソースインストール
-https://github.com/phpenv/phpenv のREADMEに従って、php-buildを併用してインストール。
-
-```
-phpenv install 7.3.1
-```
-phpenvのデフォルトのconfigureオプションは `cat php-build/share/php-build/default_configure_options`
-
-```
---without-pear
---with-gd
---enable-sockets
---with-jpeg-dir=/usr
---with-png-dir=/usr
---enable-exif
---enable-zip
---with-zlib
---with-zlib-dir=/usr
---with-bz2
---enable-intl
---with-kerberos
---with-openssl
---enable-soap
---enable-xmlreader
---with-xsl
---enable-ftp
---enable-cgi
---with-curl=/usr
---with-tidy
---with-xmlrpc
---enable-sysvsem
---enable-sysvshm
---enable-shmop
---with-mysqli=mysqlnd
---with-pdo-mysql=mysqlnd
---with-pdo-sqlite
---enable-pcntl
---with-readline
---enable-mbstring
---disable-debug
---enable-fpm
---enable-bcmath
---enable-phpdbg
-```
-
-なので、一般的に必要とされるものはだいたい入ってる。phpdbgもデフォで入る。
-
-デバッグ情報付きでコンパイルする場合
-```
-PHP_BUILD_CONFIGURE_OPTS="--enable-debug" phpenv install 7.3.5
-```
-~~これで動くのかは検証中~~ デフォルトオプションに `--disable-debug` が入っているので上書き出来なかった。
+[phpenv+php-buildでのDebug用PHPのビルド](https://blog.hanhans.net/2019/10/14/phpenv-use-alt-name/)
 
 
-~~または、~~上記のphp-buildのdefault-optionを直接書き換える
-`--disable-debug` -> `--enable-debug`
-~~こっちのが確実~~ この方法でビルドしないとdebug情報が取得出来ない。
-
-# php-fpmのデバッグ実行
-php-fpmは下記の設定を変更して、masterプロセス1とpoolプロセス1の合計２プロセスになるようにする。
-```
-```
+## Nginxのdebug実行
 
 Nginxはdebug中に504Gateway Timeoutが発生しないようにTimeout設定を変更する。下記のconfを `/etc/nginx/conf.d`の中にでも放り込んでおく。
 ```timeout.conf
