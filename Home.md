@@ -37,7 +37,7 @@ proxy_read_timeout          600;
 send_timeout                600;
 ```
 
-`ps aux | grep php-fpm` | grep pool`
+`ps aux | grep php-fpm\` | grep pool`
 
 出てきたプロセスIDを控えておいて
 
