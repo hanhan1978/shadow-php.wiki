@@ -149,9 +149,24 @@ string(5) "aiueo"
 
 
 
-## Nginxのdebug実行
+# `php-fpm`で実行されるファイルのdebug実行
+PHPといえば、ウェブアプリケーションとして利用されることがほとんどでしょう。`php-fpm`で実行される処理をステップ実行することで、PHPがウェブアプリケーションとして動作する時の処理を詳細に追いかけることができます。
 
-Nginxはdebug中に504Gateway Timeoutが発生しないようにTimeout設定を変更する。下記のconfを `/etc/nginx/conf.d`の中にでも放り込んでおく。
+## Nginxの設定
+最低限、以下のような設定をおこなってください。fastcgiでproxyした時にタイムアウトしてしまわないように値を600sに延ばしておきます。
+```
+    root /home/hanhan/dev/hanhan/phpstudy/htdocs;
+    # pass PHP scripts to FastCGI server
+    #
+    location ~ \.php$ {
+       include snippets/fastcgi-php.conf;
+       fastcgi_send_timeout 600s;
+       fastcgi_read_timeout 600s;
+       fastcgi_pass 127.0.0.1:9000;
+    }
+```
+
+Nginxもdebug中に504Gateway Timeoutが発生しないようにTimeout設定を変更します。下記のconfを `/etc/nginx/conf.d`の中にでも放り込んでおく。
 ```timeout.conf
 proxy_connect_timeout       600;
 proxy_send_timeout          600;
@@ -159,9 +174,46 @@ proxy_read_timeout          600;
 send_timeout                600;
 ```
 
-`ps aux | grep php-fpm | grep pool`
+## php-fpmの設定
+まずはプロセスIDを使って`gdb`でデバッグを行いたいので、`php-fpm`が立ち上げるpoolプロセスを1つに限定してしまいます。
+設定ファイルは`$HOME/.phpenv/versions/[phpのバージョン]/etc/php-fpm.d/www.conf`です。
+```conf
+pm = static
+pm.max_children = 1
+pm.start_servers = 1
+pm.max_spare_servers = 1
+```
 
-出てきたプロセスIDを控えておいて
+ここまで設定すれば準備完了です。nginxとphp-fpmを起動してみましょう。
+
+```bash
+$ sudo nginx
+$ php-fpm
+$ ps aux | grep php-fpm
+hanhan   11361  0.0  0.0 366968 13120 ?        Ss   05:46   0:00 php-fpm: master process (/home/hanhan/.phpenv/versions/7.4.2_debug/etc/php-fpm.conf)
+hanhan   11362  0.0  0.0 366968  8308 ?        S    05:46   0:00 php-fpm: pool www
+```
+このように、poolのプロセスが一つだけになっていれば成功です。上の例だと`11362`がpoolのプロセスIDです。
+
+## gdbでphp-fpmのプロセスをデバッグする
+
+サンプルで利用するPHPのファイル
+```PHP
+<?php
+
+echo "This is index.<BR>";
+
+$str1 = 'abcde';
+$str2 = '12345';
+
+$result = strcmp($str1, $str2);
+
+echo "st1 = {$str1}, str2 = {$str2}, strcmp result => {$result}<br>";
+```
+
+ブラウザから見ると、このように見えます。
+
+
 
 `sudo gdb -p [process id]`
 
