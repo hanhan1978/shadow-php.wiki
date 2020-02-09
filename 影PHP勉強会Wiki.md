@@ -1,6 +1,5 @@
 # 目的
-php-fpmでHello Worldがどのように実行されるのかを、できるだけ詳細に追いかける。
-php-fpmの php_sapi_nameは `fpm-fcgi`
+
 
 
 # Refererences
