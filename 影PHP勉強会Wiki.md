@@ -26,7 +26,7 @@ PHPで書かれたソースコードは、PHPStormやVSCode、Vim、Emacsなど�
 - [PHP AST徹底解説](https://www.slideshare.net/do_aki/php-ast)
 - [PHPとSAPIとZend Engine3と](https://www.slideshare.net/do_aki/php-sapi-zendengine3)
 
-## GNU GLOBALS
+## ブラウザから楽々読めるPHPソースコード(GNU GLOBALSを利用)
 - [PHP7.3](https://src.hanhans.net/php73/)
 - [PHP7.2](https://src.hanhans.net/php72/)
 - [PHP5.5](https://src.hanhans.net/php55/)
