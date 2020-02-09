@@ -21,9 +21,9 @@ PHPで書かれたソースコードは、PHPStormやVSCode、Vim、Emacsなど�
 1. [PHPソースコードを読む環境](https://github.com/hanhan1978/shadow-php/wiki/PHP%E3%82%BD%E3%83%BC%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E8%AA%AD%E3%82%80%E7%92%B0%E5%A2%83)
 1. [デバッグ用のPHPソースコードコンパイル](https://github.com/hanhan1978/shadow-php/wiki/%E3%83%87%E3%83%90%E3%83%83%E3%82%B0%E7%94%A8%E3%81%AEPHP%E3%82%BD%E3%83%BC%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%89%E3%82%B3%E3%83%B3%E3%83%91%E3%82%A4%E3%83%AB)
 1. [読み始める前に必要な事前知識](https://github.com/hanhan1978/shadow-php/wiki/%E8%AA%AD%E3%81%BF%E5%A7%8B%E3%82%81%E3%82%8B%E5%89%8D%E3%81%AB%E5%BF%85%E8%A6%81%E3%81%AA%E4%BA%8B%E5%89%8D%E7%9F%A5%E8%AD%98)
-1. [GNU Debuggerを使ったデバッグ実行方法]()
+1. [GNU Debuggerを使ったデバッグ実行方法](https://github.com/hanhan1978/shadow-php/wiki/GNU-Debugger%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E3%83%87%E3%83%90%E3%83%83%E3%82%B0%E5%AE%9F%E8%A1%8C%E6%96%B9%E6%B3%95)
 
-# 参照
+# 参考情報
 
 ## Slides & Blogs
 - [php-src の歩き方](https://www.slideshare.net/do_aki/phpsrc)
@@ -38,31 +38,8 @@ PHPで書かれたソースコードは、PHPStormやVSCode、Vim、Emacsなど�
 - [PHP5.5](https://src.hanhans.net/php55/)
 
 
-## PHPのソースインストール
-[phpenv+php-buildでのDebug用PHPのビルド](https://blog.hanhans.net/2019/10/14/phpenv-use-alt-name/)
 
 
-## Nginxのdebug実行
-
-Nginxはdebug中に504Gateway Timeoutが発生しないようにTimeout設定を変更する。下記のconfを `/etc/nginx/conf.d`の中にでも放り込んでおく。
-```timeout.conf
-proxy_connect_timeout       600;
-proxy_send_timeout          600;
-proxy_read_timeout          600;
-send_timeout                600;
-```
-
-`ps aux | grep php-fpm | grep pool`
-
-出てきたプロセスIDを控えておいて
-
-`sudo gdb -p [process id]`
-
-この状態で
-
-`curl http://localhost/index.php` を実行すると、実行が完了せずにgdb側に捕捉される
-
-あとは、gdb側でひたすらstep実行して読む。
 
 ## ソースリーディングに役立つ基本知識
 
