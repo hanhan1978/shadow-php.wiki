@@ -19,7 +19,7 @@ PHPで書かれたソースコードは、PHPStormやVSCode、Vim、Emacsなど�
 本手順に従うことで、PHP-FPMで実行される場合のステップ実行、php-cliで実行される場合のステップ実行が行えるようになります。
 
 1. [PHPソースコードを読む環境](https://github.com/hanhan1978/shadow-php/wiki/PHP%E3%82%BD%E3%83%BC%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E8%AA%AD%E3%82%80%E7%92%B0%E5%A2%83)
-1. [デバッグ用のPHPソースコードコンパイル]()
+1. [デバッグ用のPHPソースコードコンパイル](https://github.com/hanhan1978/shadow-php/wiki/%E3%83%87%E3%83%90%E3%83%83%E3%82%B0%E7%94%A8%E3%81%AEPHP%E3%82%BD%E3%83%BC%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%89%E3%82%B3%E3%83%B3%E3%83%91%E3%82%A4%E3%83%AB)
 1. [読み始める前に必要な事前知識]()
 1. [GNU Debuggerを使ったデバッグ実行方法]()
 
