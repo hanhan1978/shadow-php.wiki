@@ -1,3 +1,14 @@
+gdbは、慣れるまで使いこなすのが大変です。まずは`php-cli`を使った簡単な使い方を例の通りにやってみましょう。
+
+## `php-cli`の実行をデバッグ
+
+```test.php
+<?php
+echo strcmp('aiueo', '12345');
+```
+
+
+
 ## Nginxのdebug実行
 
 Nginxはdebug中に504Gateway Timeoutが発生しないようにTimeout設定を変更する。下記のconfを `/etc/nginx/conf.d`の中にでも放り込んでおく。
