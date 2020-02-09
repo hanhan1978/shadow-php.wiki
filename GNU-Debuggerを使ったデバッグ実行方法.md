@@ -212,13 +212,14 @@ echo "st1 = {$str1}, str2 = {$str2}, strcmp result => {$result}<br>";
 ```
 
 ブラウザから見ると、このように見えます。
+![sample index page](https://github.com/hanhan1978/shadow-php/blob/master/images/sample_index.png)
 
+プロセスをgdbでデバッグします。
+```bash
+$ sudo gdb -p [process id]
+.....(省略)....
+(gdb)
+```
+この状態で、他のコマンドラインから`curl http://localhost/index.php` を実行すると、curlの実行が完了せず`待ち`の状態になります。
 
-
-`sudo gdb -p [process id]`
-
-この状態で
-
-`curl http://localhost/index.php` を実行すると、実行が完了せずにgdb側に捕捉される
-
-あとは、gdb側でひたすらstep実行して読む。
+あとは、gdb側でひたすらstep実行して読みます。この先は、`php-cli`の時と手順は同じです。このようにプロセスIDを指定して`gdb`を行うことで任意のスクリプトをデバッグすることが可能になります。
