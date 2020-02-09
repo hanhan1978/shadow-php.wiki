@@ -1,4 +1,5 @@
 # 目的
+PHP本体のソースコードを、**誰もが読んで理解することが出来るようにする**ことが目的です。
 
 
 
@@ -18,9 +19,6 @@
 - [PHP7.2](https://src.hanhans.net/php72/)
 - [PHP5.5](https://src.hanhans.net/php55/)
 
-## memo
-とりあえず、全体的にダラッと書いていく。
-長くなってきたら、ページ分割。
 
 ## PHPのソースインストール
 [phpenv+php-buildでのDebug用PHPのビルド](https://blog.hanhans.net/2019/10/14/phpenv-use-alt-name/)
