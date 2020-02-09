@@ -1,23 +1,15 @@
-## ビルド＆デバッグ実行環境の概要
+# PHPソースコードを読む環境の作り方
 
-PHPのソースコードは、Githubから簡単にダウンロードすることが出来ます。
+ソースコードをステップ実行しながら読むための環境は、以下の条件を満たす必要があります。
 
-https://github.com/php/php-src
+1. PHPをソースコードからコンパイル出来ること
+2. gdb(GNU Debugger)が利用できること
 
-基本的には、このリポジトリをcloneして、適当なエディタで開けば、読めます。
-しかし、読めるという事実は、分かるということは保障してくれません。
+## PHPをソースコードからコンパイル出来る環境
 
-また、`Git`管理されたソースコードは、`.git`ディレクトリも巨大なため、エディタで読み込んだ時にしばしば遅延などが発生してイライラすることもあります。
-いちいち、読みたい対象のPHPバージョンを`switch`するのも面倒くさいです。※switchも時間かかります。
+現在、市場に存在する主なOSは、Windows, Mac OSX, Linux(Ubuntu, CentOS等)です。
 
-そこで、PHPソースコードを読む環境としてお勧めしたいのは、以下の図の通りです。
-
-- PHPのビルド、ソースコードの取得
-    - PHP-BUILD
-    - PHPENV
-- GNU Debugger
-
-図にも記述されているとおり、ビルド環境はLinuxであることが望ましいです。リポジトリのrootディレクトリに`.gdbinit`と呼ばれるgdb用のヘルパースクリプトがおいてあるのをみても分かる通り、現状でPHP自体の開発を行っている開発者の方々はLinuxベースで行っているようで す。
+この中で、本手順が推奨するのはLinuxです。
 
 Mac OSXは、gccではなくclang(llvm)を使っています。llvmのデバッガーはlldvであり、gdbと同じような機能は提供されているのですが、少しずつ異なります。
 残念ながら統計データは見つけられなかったのですが、 実際にPHPが動作する本番環境は、Ubuntu, CentOS等に代表されるLinuxサーバーが過半を占めると想像します。
@@ -26,15 +18,27 @@ Mac OSXは、gccではなくclang(llvm)を使っています。llvmのデバッ�
 Mac OSXやWindows環境の方は、Vagrant等を使ってUbuntu 16.04LTS~18.04LTS, またはCentOS7をインストールして下さい。
 ラップトップにUbuntu desktopをインストールしている方は、そのままで大丈夫です。
 
-## PHPのコンパイル
-下記のURLを参考にして、コンパイルして下さい。
-[phpenv+php-buildでのDebug用PHPのビルド](https://blog.hanhans.net/2019/10/14/phpenv-use-alt-name/)
+※本番環境にWindowsサーバーを使っているような場合においては、Windows環境においてビルドやデバッグを行うと良いと思います。
 
-php-build, phpenvを使うことで、複数のPHPバージョンを簡単に切り替えることが出来ます。
-また、`definitions`ファイルを適宜作成することで、同じバージョンでも拡張の構成が違うPHPを作ることも可能です。
+## gdb(GNU Debugger)が利用できること
 
-[スクショ]
+Linuxであれば、Cのコンパイラとしてgccがインストールされますので、通常はgdbも一緒にインストールされているはずです。下記のコマンドで確認出来ます。
 
-## エディタ
-ソースコードを読むエディタについては、各自でお好きなものを利用してください。下記のスクリーンショットはvimを使ってソースコードを開いている例です。
-Vagrantなどを使う場合は、ホスト側のエディタを使うのが良いかと思います。
+```
+$ gdb --version
+GNU gdb (Ubuntu 8.1-0ubuntu3.2) 8.1.0.20180409-git
+Copyright (C) 2018 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.  Type "show copying"
+and "show warranty" for details.
+This GDB was configured as "x86_64-linux-gnu".
+Type "show configuration" for configuration details.
+For bug reporting instructions, please see:
+<http://www.gnu.org/software/gdb/bugs/>.
+Find the GDB manual and other documentation resources online at:
+<http://www.gnu.org/software/gdb/documentation/>.
+For help, type "help".
+Type "apropos word" to search for commands related to "word".
+
+```
