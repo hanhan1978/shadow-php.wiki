@@ -40,15 +40,27 @@ Remote Containerをクリック
 
 <img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_01.png" width="300">
 
+pull済みのローカルコンテナを新しいウィンドウで開く
 
-![](https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_02.png)
+<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_02.png" width="300">
+
+Debug実行のタブを開いて、JSONファイルの追加をクリック
+
+<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_03.png" width="300">
+
+最初はコンテナ内に、デバッグ用拡張が入ってないので、追加をクリック
+
+<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_04.png" width="350">
 
 
-![](https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_03.png)
-![](https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_04.png)
-![](https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_05.png)
-![](https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_06.png)
-![](https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_07.png)
-![](https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_08.png)
-![](https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_09.png)
-![](https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_10.png)
+<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_05.png" width="350">
+
+<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_06.png" width="350">
+
+<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_07.png" width="350">
+
+<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_08.png" width="350">
+
+<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_09.png" width="350">
+
+<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_10.png" width="600">
