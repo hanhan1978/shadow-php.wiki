@@ -1,10 +1,11 @@
 # 準備するもの
-### VSCode
+### 1. VSCode
 インストールする拡張
   - Remote containers
   - C/C++
 
-### Docker
+### 2. Docker
+Docker for MacでもWindowsでもOSに合わせてインストールしておく。
 
 # コンテナをpull
 ```
