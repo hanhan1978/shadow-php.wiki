@@ -23,6 +23,9 @@ PHPで書かれたソースコードは、PHPStormやVSCode、Vim、Emacsなど�
 1. [読み始める前に必要な事前知識](https://github.com/hanhan1978/shadow-php/wiki/%E8%AA%AD%E3%81%BF%E5%A7%8B%E3%82%81%E3%82%8B%E5%89%8D%E3%81%AB%E5%BF%85%E8%A6%81%E3%81%AA%E4%BA%8B%E5%89%8D%E7%9F%A5%E8%AD%98)
 1. [GNU Debuggerを使ったデバッグ実行方法](https://github.com/hanhan1978/shadow-php/wiki/GNU-Debugger%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E3%83%87%E3%83%90%E3%83%83%E3%82%B0%E5%AE%9F%E8%A1%8C%E6%96%B9%E6%B3%95)
 
+## コンテナを使ったお手軽手順
+[VSCodeとデバッグ用コンテナを使った簡単手順](https://github.com/hanhan1978/shadow-php/wiki/VSCode%E3%81%A8%E3%83%87%E3%83%90%E3%83%83%E3%82%B0%E7%94%A8%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E7%B0%A1%E5%8D%98%E6%89%8B%E9%A0%86)
+
 # 参考情報
 
 ## Slides & Blogs
