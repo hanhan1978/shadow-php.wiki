@@ -62,7 +62,7 @@ C/C++拡張をインストールしてリロード
 
 JSONファイルは、赤字の部分を編集。PHPをインタラクティブモードで開くように設定
 
-<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_07.png" width="350">
+<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_07.png" width="700">
 
 ブレークポイントは、コマンドではなく、GUIの左ペインから追加する。
 
@@ -75,4 +75,4 @@ PHPのインタラクティブシェルは、Terminalタブに出てくるので
 
 ブレークポイントが適切に設定されていれば、ステップ実行できるようになる。
 
-<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_10.png" width="600">
+<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_10.png" width="700">
