@@ -73,6 +73,7 @@ PHPのインタラクティブシェルは、Terminalタブに出てくるので
 
 <img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_09.png" width="300">
 
-ブレークポイントが適切に設定されていれば、ステップ実行できるようになる。
+ブレークポイントが適切に設定されていれば、GUI上で該当ソースコードが表示される。
+以後のステップ実行は、F10, F11, F12のショートカットを使うか、GUIのステップ実行用のメニューから行う。
 
 <img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_10.png" width="700">
