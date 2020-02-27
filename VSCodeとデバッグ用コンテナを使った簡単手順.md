@@ -37,3 +37,13 @@ c -> 次のbreakpointまで実行
 
 # VSCodeを起動
 
+![](https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_01.png)
+![](https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_02.png)
+![](https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_03.png)
+![](https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_04.png)
+![](https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_05.png)
+![](https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_06.png)
+![](https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_07.png)
+![](https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_08.png)
+![](https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_09.png)
+![](https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_10.png)
