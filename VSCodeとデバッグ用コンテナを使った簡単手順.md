@@ -50,17 +50,29 @@ Debug実行のタブを開いて、JSONファイルの追加をクリック
 
 最初はコンテナ内に、デバッグ用拡張が入ってないので、追加をクリック
 
-<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_04.png" width="350">
+<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_04.png" width="400">
 
+C/C++拡張をインストールしてリロード
 
-<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_05.png" width="350">
+<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_05.png" width="400">
 
-<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_06.png" width="350">
+再度、JSONファイルの追加を行うと、C++が選べるようになっているので選択して追加
+
+<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_06.png" width="400">
+
+JSONファイルは、赤字の部分を編集。PHPをインタラクティブモードで開くように設定
 
 <img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_07.png" width="350">
 
-<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_08.png" width="350">
+ブレークポイントは、コマンドではなく、GUIの左ペインから追加する。
 
-<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_09.png" width="350">
+<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_08.png" width="300">
+
+PHPのインタラクティブシェルは、Terminalタブに出てくるのでTerminalタブを開いておく。
+デバッグの緑矢印をクリックしたあと、適当に `var_dump`を実行して見る。
+
+<img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_09.png" width="300">
+
+ブレークポイントが適切に設定されていれば、ステップ実行できるようになる。
 
 <img src="https://github.com/hanhan1978/shadow-php/blob/master/images/vscode_10.png" width="600">
