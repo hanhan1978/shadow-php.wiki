@@ -38,6 +38,7 @@ PHPで書かれたソースコードは、PHPStormやVSCode、Vim、Emacsなど�
 - [PHP AST徹底解説](https://www.slideshare.net/do_aki/php-ast)
 - [PHPとSAPIとZend Engine3と](https://www.slideshare.net/do_aki/php-sapi-zendengine3)
 - [ソースコードを読む技術 - Rubyソースコード完全解説 序章](http://i.loveruby.net/ja/rhg/book/intro.html)
+- [[Into the php kernel] The execution process of Zend engine - Programmer Sought](https://www.programmersought.com/article/32014078078/)
 
 ## ブラウザから楽々読めるPHPソースコード(GNU GLOBALSを利用)
 - [PHP7.3](https://src.hanhans.net/php73/)
